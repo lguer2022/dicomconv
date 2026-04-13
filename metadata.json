@@ -1,0 +1,5 @@
+{
+  "name": "Convertidor de Imágenes DICOM",
+  "description": "Convierte imagenes de diganóstico medico DICOM (RX o mamografías) a formato JPG o PNG con facilidad",
+  "requestFramePermissions": []
+}
